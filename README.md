@@ -6,6 +6,8 @@
 
 Бот: [@inai_mobile_support_bot](https://t.me/inai_mobile_support_bot)
 
+[![check](https://github.com/Dexiv/kyrgyz-russian-support-bot/actions/workflows/check.yml/badge.svg)](https://github.com/Dexiv/kyrgyz-russian-support-bot/actions/workflows/check.yml)
+
 > **Читать начинать отсюда:** [docs/GUIDE.md](docs/GUIDE.md) — где какие
 > баллы, как устроен код, путь одного вопроса от буквы до ответа, питч и
 > ответы на вопросы жюри.
